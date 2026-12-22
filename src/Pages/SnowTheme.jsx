@@ -4,7 +4,7 @@ export default function SnowTheme() {
   return (
     <Snowfall
       snowflakeCount={100}
-      color="#FFFFFF"
+      color="#ffffff"
       radius={[0.5, 3]}
       speed={[0.5, 2]}
       wind={[-0.5, 1]}

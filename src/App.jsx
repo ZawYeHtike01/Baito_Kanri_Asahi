@@ -28,7 +28,8 @@ import Student from "./admin/Pages/Student";
 import StudentProfile from "./admin/Pages/StudentProfoile";
 import Course from "./admin/Pages/Course";
 import CheckLimit from "./admin/Pages/CheckLimit";
-import SnowTheme from "./Pages/SnowTheme"
+import SnowTheme from "./Pages/SnowTheme";
+import Christmas from "./Components/Christmas";
 const AppContext = createContext();
 
 const routes = [
@@ -284,6 +285,7 @@ function App() {
       <RouterProvider router={router} />
       <CssBaseline />
       <SnowTheme/>
+      <Christmas/>
     </AppContext.Provider>
   );
 }
